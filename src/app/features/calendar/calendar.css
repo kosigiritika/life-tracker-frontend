@@ -1,0 +1,29 @@
+.calendar-grid {
+  display: grid;                                /* REQUIRED */
+  grid-template-columns: repeat(7, 1fr);         /* 7 equal columns */
+  grid-auto-rows: 60px;                          /* consistent height */
+  gap: 4px;                                      /* spacing between cells */
+  text-align: center;
+  margin-top: 10px;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* <-- same as calendar-grid */
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+
+.calendar-cell {
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  min-height: 40px;
+  font-size: 14px;
+}
+
+.calendar-cell.empty {
+  background-color: #f7f7f7;
+  border: none;
+}

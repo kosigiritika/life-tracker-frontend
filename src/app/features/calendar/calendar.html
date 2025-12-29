@@ -1,0 +1,30 @@
+<div>
+  <!-- Month Header -->
+  <div class="calendar-nav">
+    <button (click)="goToPreviousMonth()">&#171;</button>
+    <h2>{{ monthName }} {{ year }}</h2>
+    <button (click)="goToNextMonth()">&#187;</button>
+  </div>
+
+  <!-- Days of Week Row -->
+  <div class="calendar-weekdays">
+    <div>Sun</div>
+    <div>Mon</div>
+    <div>Tue</div>
+    <div>Wed</div>
+    <div>Thu</div>
+    <div>Fri</div>
+    <div>Sat</div>
+  </div>
+
+  <!-- Dates -->
+  <div class="calendar-grid">
+    <div
+      *ngFor="let date of datesArray"
+      class="calendar-cell"
+      [class.empty]="date === null"
+    >
+      <span *ngIf="date">{{ date }}</span>
+    </div>
+  </div>
+</div>
